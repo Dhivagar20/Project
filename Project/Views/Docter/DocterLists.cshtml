@@ -1,0 +1,38 @@
+﻿@model IEnumerable<Project.Models.Docter.Docter>
+
+<h2>Doctor List</h2>
+<a asp-action="AddDetails" class="btn btn-primary">➕ Add Doctor</a>
+<table class="table table-bordered mt-3">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Specialization</th>
+            <th>Contact</th>
+            <th>Availability Status</th>
+            <th>Free Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var doc in Model)
+        {
+            <tr>
+                <td>@doc.Name</td>
+                <td>@doc.Specialization</td>
+                <td>@doc.ContactNumber</td>
+                <td>@(doc.IsAvailable ? "Available" : "Not Available")</td>
+                <td>
+                    @(doc.IsAvailable ? (doc.IsFree ? "Free" : "Not Free") : "N/A")
+                </td>
+                <td>
+                    <a asp-action="UpdateAvailability" asp-route-id="@doc.DoctorId" class="btn btn-info btn-sm">Set Availability</a>
+                    <a asp-action="UpdateDetails" asp-route-id="@doc.DoctorId" class="btn btn-warning btn-sm">Update Details</a>
+                    <form asp-action="DeleteDetails" asp-route-id="@doc.DoctorId" method="post" style="display:inline;">
+                        @Html.AntiForgeryToken()
+                        <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure you want to delete this doctor?');">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

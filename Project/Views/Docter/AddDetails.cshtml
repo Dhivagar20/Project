@@ -1,0 +1,81 @@
+﻿@model Project.Models.Docter.Docter
+
+<h2>Add Doctor Details</h2>
+
+<form asp-action="AddDetails" method="post">
+    @Html.AntiForgeryToken()
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Specialization"></label>
+        <select asp-for="Specialization" class="form-control"
+                asp-items="@(new SelectList(ViewBag.Specializations))">
+            <option value="">-- Select Specialization --</option>
+        </select>
+        <span asp-validation-for="Specialization" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ContactNumber"></label>
+        <input type="text" asp-for="ContactNumber" class="form-control" maxlength="10" pattern="\d{10}" placeholder="Enter 10-digit number" />
+        <span asp-validation-for="ContactNumber" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mt-3">
+        <label>Is the doctor available?</label>
+        <div class="form-check">
+            <input type="radio" asp-for="IsAvailable" id="isAvailableYes" value="true" class="form-check-input" />
+            <label class="form-check-label" for="isAvailableYes">Yes</label>
+        </div>
+        <div class="form-check">
+            <input type="radio" asp-for="IsAvailable" id="isAvailableNo" value="false" class="form-check-input" checked />
+            <label class="form-check-label" for="isAvailableNo">No</label>
+        </div>
+    </div>
+
+    <div class="form-group mt-3" id="freeStatusGroup">
+        <label>Is the doctor has any appointment?</label>
+        <div class="form-check">
+            <input type="radio" asp-for="IsFree" id="isFreeYes" value="true" class="form-check-input" />
+            <label class="form-check-label" for="isFreeYes">Yes</l
+                abel>
+        </div>
+        <div class="form-check">
+            <input type="radio" asp-for="IsFree" id="isFreeNo" value="false" class="form-check-input" />
+            <label class="form-check-label" for="isFreeNo">No</label>
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-success mt-3">Save</button>
+</form>
+
+@section Scripts {
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            // Function to toggle the free/not free radio buttons
+            function toggleFreeStatus() {
+                var isAvailable = $("input[name='IsAvailable']:checked").val();
+                if (isAvailable === "true") {
+                    $("#freeStatusGroup").show();
+                } else {
+                    $("#freeStatusGroup").hide();
+                    // Automatically select "No" for "Is the doctor free?"
+                    $("#isFreeNo").prop("checked", true);
+                }
+            }
+
+            // Call the function on page load to set the initial state
+            toggleFreeStatus();
+
+            // Call the function when the "Is the doctor available?" radio button is changed
+            $("input[name='IsAvailable']").change(function () {
+                toggleFreeStatus();
+            });
+        });
+    </script>
+}

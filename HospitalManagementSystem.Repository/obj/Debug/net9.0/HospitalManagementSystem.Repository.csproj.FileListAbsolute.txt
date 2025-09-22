@@ -1,0 +1,11 @@
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Repository\bin\Debug\net9.0\HospitalManagementSystem.Repository.deps.json
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Repository\bin\Debug\net9.0\HospitalManagementSystem.Repository.dll
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Repository\bin\Debug\net9.0\HospitalManagementSystem.Repository.pdb
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Repository\obj\Debug\net9.0\HospitalManagementSystem.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Repository\obj\Debug\net9.0\HospitalManagementSystem.Repository.AssemblyInfoInputs.cache
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Repository\obj\Debug\net9.0\HospitalManagementSystem.Repository.AssemblyInfo.cs
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Repository\obj\Debug\net9.0\HospitalManagementSystem.Repository.csproj.CoreCompileInputs.cache
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Repository\obj\Debug\net9.0\HospitalManagementSystem.Repository.dll
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Repository\obj\Debug\net9.0\refint\HospitalManagementSystem.Repository.dll
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Repository\obj\Debug\net9.0\HospitalManagementSystem.Repository.pdb
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Repository\obj\Debug\net9.0\ref\HospitalManagementSystem.Repository.dll

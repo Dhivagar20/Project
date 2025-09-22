@@ -1,0 +1,15 @@
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\bin\Debug\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\bin\Debug\HospitalManagementSystem.Unit Test.dll
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\bin\Debug\HospitalManagementSystem.Unit Test.pdb
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\obj\Debug\HospitalManagementSystem.Unit Test.csproj.AssemblyReference.cache
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\obj\Debug\HospitalManagementSystem.Unit Test.csproj.CoreCompileInputs.cache
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\obj\Debug\Hospital.B5BAED2E.Up2Date
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\obj\Debug\HospitalManagementSystem.Unit Test.dll
+C:\Users\2438786\source\repos\Project\HospitalManagementSystem.Unit Test\obj\Debug\HospitalManagementSystem.Unit Test.pdb

@@ -1,0 +1,29 @@
+﻿@model Project.Models.Docter.Docter
+
+<h2>@(ViewContext.RouteData.Values["action"].ToString() == "AddDetails" ? "Add Doctor" : "Update Doctor")</h2>
+
+<form asp-action="@ViewContext.RouteData.Values["action"]" method="post">
+    <div class="form-group">
+        <label asp-for="Name"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Specialization"></label>
+        <input asp-for="Specialization" class="form-control" />
+        <span asp-validation-for="Specialization" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ContactNumber"></label>
+        <input asp-for="ContactNumber" class="form-control" />
+        <span asp-validation-for="ContactNumber" class="text-danger"></span>
+    </div>
+
+  
+
+    <button type="submit" class="btn btn-success">Save</button>
+</form>
+
+
